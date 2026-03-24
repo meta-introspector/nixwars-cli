@@ -1,0 +1,1 @@
+/mnt/data1/git/github.com/meta-introspector/nixwars-cli/target/debug/nixwars: /mnt/data1/git/github.com/meta-introspector/nixwars-cli/src/lib.rs /mnt/data1/git/github.com/meta-introspector/nixwars-cli/src/main.rs
